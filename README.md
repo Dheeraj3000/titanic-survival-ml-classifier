@@ -16,7 +16,7 @@ Public Kaggle Titanic dataset (cleaned upstream in `Data-cleaning-using-python-a
 - `README.md`
 
 ## How to Run (Colab)
-1. Open `titanic_ml_classifier.ipynb` in Google Colab.
+1. Open `first_machine learning classifier.ipynb` in Google Colab.
 2. Upload `titanic_cleaned.csv` to the **Files** sidebar.
 3. Run all cells in order (`ml_classifier_writeup.md` is generated at the end).
 
